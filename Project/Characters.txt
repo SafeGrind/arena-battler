@@ -1,0 +1,5 @@
+Warrior,25,10,15,Berserk
+Mage,20,10,20,MagicMissiles
+Archer,15,10,25,PiercingShot
+Saint,18,12,10,HealingHand
+Tank,20,15,15,ShieldBash

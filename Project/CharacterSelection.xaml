@@ -1,0 +1,43 @@
+﻿<Window x:Class="Project.CharacterSelection"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Project"
+        mc:Ignorable="d"
+        Title="CharacterSelection" Height="1080" Width="1920">
+    <Grid>
+        <!-- Background color -->
+        <Border Background="Black" Opacity="0.8"></Border>
+
+        <!-- Currently Selected character stats-->
+        <StackPanel HorizontalAlignment="Left">
+            <StackPanel.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </StackPanel.Effect>
+            <TextBlock Name="txtName" Text="Warrior" Foreground="White" FontSize="64" TextAlignment="Center"></TextBlock>
+            <Image Name="imgProfile" Source="/Images/Warrior.png" Width="200"></Image>
+            <TextBlock Text="Stats" Foreground="White" FontSize="48" TextAlignment="Center"></TextBlock>
+            <TextBlock Name="txtHp" Text="HP" Foreground="White" FontSize="48"></TextBlock>
+            <TextBlock Name="txtDefense" Text="DEFENSE" Foreground="White" FontSize="48"></TextBlock>
+            <TextBlock Name="txtAttack" Text="ATTACK" Foreground="White" FontSize="48"></TextBlock>
+            <TextBlock Name="txtCritChance" Text="CRIT CHANCE" Foreground="White" FontSize="48"></TextBlock>
+            <TextBlock Name="txtAbility" Text="ABILITY - BERSERK" Foreground="White" FontSize="48"></TextBlock>
+            <TextBlock Name="txtAbilityDescription" Text="Get 2x attack but lose ALL defense" Foreground="White" FontSize="30"></TextBlock>
+        </StackPanel>
+        
+        <!-- Navigatiton buttons -->
+        <StackPanel HorizontalAlignment="Left" VerticalAlignment="Bottom">
+            <StackPanel.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </StackPanel.Effect>
+            <Button Content="Create Character" Click="Create_Click" BorderBrush="Transparent" Background="Transparent" Foreground="White" FontSize="48"></Button>
+            <Button Content="Delete Character" Click="Delete_Click" BorderBrush="Transparent" Background="Transparent" Foreground="White" FontSize="48"></Button>
+            <Button Content="Back" Click="Back_Click" BorderBrush="Transparent" Background="Transparent" Foreground="White" FontSize="48"></Button>
+        </StackPanel>
+        
+        <!-- WrapPanel with all the characters-->
+        <WrapPanel Margin="745,51,159,51" Background="White" Name="pnlCharacters">
+        </WrapPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,65 @@
+﻿<Window x:Class="Project.Battle"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Project"
+        mc:Ignorable="d"
+        Title="Battle" Height="1080" Width="1920">
+    <Grid>
+        <!-- Background color-->
+        <Border Background="Black" Opacity="0.8"></Border>
+        <!-- Computer -->
+        <StackPanel Background="White" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="50">
+            <StackPanel.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </StackPanel.Effect>
+            <StackPanel Orientation="Horizontal">
+                <Image Name="imgAi" Source="/Images/Warrior.png" Height="70" HorizontalAlignment="Left"></Image>
+                <TextBlock Name="txtAi" Text="Player" FontSize="40" VerticalAlignment="Bottom"></TextBlock>
+                <TextBlock Name="txtAiClass" Text="Class: Warrior" FontSize="40" VerticalAlignment="Bottom" Margin="450,0,0,0"></TextBlock>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Name="txtAiHp" Text="100/100" FontSize="30"></TextBlock>
+                <Border Name="brdAiHp" Background="Green" Width="750" Margin="20,7"></Border>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Name="pnlAiStamina" Margin="0,10,0,0"></StackPanel>
+        </StackPanel>
+        <!-- Player -->
+        <StackPanel Background="White" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="50">
+            <StackPanel.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </StackPanel.Effect>
+            <StackPanel Orientation="Horizontal">
+                <Image Name="imgPlayer" Source="/Images/Warrior.png" Height="70" HorizontalAlignment="Left"></Image>
+                <TextBlock Name="txtPlayer" Text="Player" FontSize="40" VerticalAlignment="Bottom"></TextBlock>
+                <TextBlock Name="txtPlayerClass" Text="Class: Warrior" FontSize="40" VerticalAlignment="Bottom" Margin="450,0,0,0"></TextBlock>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Name="txtPlayerHp" Text="100/100" FontSize="30"></TextBlock>
+                <Border Name="brdPlayerHp" Background="Green" Width="750" Margin="20,7"></Border>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Name="pnlPlayerStamina" Margin="0,10,0,0"></StackPanel>
+        </StackPanel>
+        
+        <!-- Turn options -->
+        <Button Background="White" Margin="135,749,1405,89" Click="Attack_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </Button.Effect>
+            <TextBlock Text="Attack" FontSize="64" TextAlignment="Center" VerticalAlignment="Center"></TextBlock>
+        </Button>
+        <Button Background="White" Margin="770,722,770,115" Click="Block_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </Button.Effect>
+            <TextBlock Text="Block" FontSize="64" TextAlignment="Center" VerticalAlignment="Center"></TextBlock>
+        </Button>
+        <Button Background="White" Margin="1405,779,135,58" Click="Ability_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="DeepPink" BlurRadius="100" ></DropShadowEffect>
+            </Button.Effect>
+            <TextBlock Text="Ability" FontSize="64" TextAlignment="Center" VerticalAlignment="Center"></TextBlock>
+        </Button>
+    </Grid>
+</Window>
